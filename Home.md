@@ -42,7 +42,7 @@
 ## Прошивка для данного реле, как собрать ее и прошить.
 
 
-Прошивка для данного реле собрана в конфигураторе [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/), а актуальный релиз программы PTVO тут [***LaRFS_CC2652_RELAY8X download***](https://ptvo.info/download/ptvo-firmware-laRFS_CC2652_RELAY8X.zip)
+Прошивка для данного реле собрана в конфигураторе [***PTVO***](https://ptvo.info/zigbee-configurable-firmware-features/), а актуальный релиз программы PTVO тут [***Latest download***](https://ptvo.info/download/ptvo-firmware-latest.zip)
 
 <div align="center">
 <img src="https://github.com/DIYZi/RFS_CC2652_RELAY8X/blob/main/images/RFS_R8X_PTVO.jpg"/>
