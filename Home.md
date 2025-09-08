@@ -118,11 +118,11 @@
     * [***Статья***](https://cs-cs.net/rele-ogranicheniya-puskovyx-tokov-led-lamp) про ограничение пусковых токов!
 2. решение простое это ограничитель пусковых токов ([***первый***](https://www.meandr.ru/mrp-101-mrp-108), [***второй***](https://www.ozon.ru/product/modul-zashchity-kontaktov-mk-5-2-469062645/) , [***третий***](https://www.ozon.ru/product/modul-zashchity-kontaktov-mk-5-1-232778279/) пример)
 3. решение не простое: использовать не механические реле с контактами, а твердотельные реле полупроводниковое SSR. Или штатное предусмотренное для монтажа на плату G3MB-202P или, если требуется более высокий ток коммутации, то внешнее (например [***первое***](https://aliexpress.ru/item/1005002503185415.html) , [***второе***](https://aliexpress.ru/item/1005001338901682.html) , [***третье***](https://aliexpress.ru/item/1005004711123546.html) , [***четвертое***](https://aliexpress.ru/item/1005005083392207.html))
-4. устройство было изготовлено в больших количествах, прошло тестирование временем, более 3 лет эксплуатации. За это время было внесено много разных изменений и улучшений. И даже более того, с этого устройство был сделан тоже римейк и уже этот римейк сейчас продается вот [***ТУТ***](https://teletype.in/@zigbeeshop/eI8bEDMSNI1)!
+4. устройство было изготовлено в больших количествах, прошло тестирование временем, более 3 лет эксплуатации. За это время было внесено много разных изменений и улучшений. И даже более того, с этого устройство был сделан тоже ремейк и уже этот ремейк сейчас продается вот [***ТУТ***](https://teletype.in/@zigbeeshop/eI8bEDMSNI1)!
 
 ## Видео гайд про это реле а также вся документация
 
-[![RFS_R8X_V14](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://youtu.be/Tn3R1di0QQY)  <sup>**- подробное видео о моем релизе 8х канального реле от известного блогера Павла**</sup>
+[![RFS_R8X_V14](https://img.shields.io/badge/YouTube-4A4A4A?logo=YouTube&logoColor=FF0000&labelColor=white&color=4A4A4A)](https://www.youtube.com/watch?v=Tn3R1di0QQY)  <sup>**- подробное видео о моем релизе 8х канального реле от известного блогера Павла**</sup>
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=GitHub&logoColor=black&labelColor=white)](https://github.com/DIYZi/RFS_CC2652_RELAY8X/tree/main/files) <sup>**- Gerber/BOM/схема/Firmware для всех кто желает самостоятельно изготовить этот реле**</sup>
 
